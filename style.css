@@ -1,0 +1,67 @@
+body {
+  background: url('https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+}
+
+.quiz-container {
+  max-width: 600px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  padding: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+#question-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.btn-option {
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-option:hover {
+  background: #0d6efd;
+  color: white;
+  transform: scale(1.05);
+}
+/* Correct answer */
+.btn-correct {
+  background-color: #28a745 !important; /* Bootstrap green */
+  color: white !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* Wrong answer */
+.btn-wrong {
+  background-color: #dc3545 !important; /* Bootstrap red */
+  color: white !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+#timer {
+  font-size: 1.2rem;
+  font-weight: 600;
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes pulse {
+  from {color: green;}
+  to {color: darkgreen;}
+}
+
+#score-board {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
